@@ -32,7 +32,7 @@ DataNest AI helps users analyze business data, forecast sales, detect anomalies,
 
 Clone the repository:
 
-    git clone https://github.com/YOUR_USERNAME/DataNest-AI.git
+  git clone https://github.com/ranjitha-v-naik/DataNest-AI.git
     cd DataNest-AI
 
 Create a virtual environment:
