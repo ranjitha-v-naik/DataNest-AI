@@ -1,0 +1,64 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+.env.*
+!.env.example
+
+# Database
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/user_uploads/
+
+# Temporary files
+*.tmp
+*.log
+.pytest_cache/
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local backups
+backup/
+*.bak
+*.backup
+
+# DataNest AI private and generated data
+data/rag_documents/
+data/user_uploads/
+data/*.db
+data/*.sqlite*
+data/**/*.db
+data/**/*.sqlite*
+*.pbix
+*.env
+.env
+
+# Backups and generated reports
+backup/
+*_Backup_*/
+reports/generated/
+
+# Development backup copies - do not publish
+*.bak
+*.bak*
+*_backup*.py
+*_Backup*.py
+*_before_*.py
+*_before_*
+*.broken
+*.failed
+frontend/app.py.backup*
+frontend/app_backup*.py
+chart_test.py
+
+frontend/app.py.before_document_fix
