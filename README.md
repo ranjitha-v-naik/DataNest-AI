@@ -18,6 +18,42 @@ DataNest AI helps users analyze business data, forecast sales, detect anomalies,
 - SQLite persistence
 - Light and dark themes
 
+
+## Application Screenshots
+
+### Dashboard
+![DataNest AI Dashboard](docs/screenshots/dashboard.png)
+
+### Business Analytics
+![Analytics](docs/screenshots/analytics.png)
+
+![Product Analytics](docs/screenshots/analytics-products.png)
+
+![Detailed Analytics](docs/screenshots/analytics-details.png)
+
+### Sales Forecasting
+![Sales Forecast](docs/screenshots/forecast.png)
+
+### Anomaly Detection
+![Anomaly Detection](docs/screenshots/anomalies.png)
+
+### AI Business Analyst
+![AI Business Analyst](docs/screenshots/ai-analyst.png)
+
+### Document AI
+![Document AI Chat](docs/screenshots/document-ai.png)
+
+![Document AI Answer](docs/screenshots/document-ai-answer.png)
+
+### Reports
+![Business Reports](docs/screenshots/reports.png)
+
+### User Profile
+![Demo User Profile](docs/screenshots/profile.png)
+
+### Application Settings
+![Settings](docs/screenshots/settings.png)
+
 ## Technology Stack
 - Python
 - Streamlit
